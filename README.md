@@ -31,37 +31,20 @@ Software Engineer and final-year Computer Science student at Ain Shams Universit
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cs,python,java,js,ts,dotnet,fastapi,nodejs,express,react,nextjs,angular,flutter,html,css,bootstrap,tailwind,postgres,mysql,mongodb,sqlite,docker,git,github,githubactions,linux,azure,postman,sklearn,tensorflow&perline=10" alt="Tech Stack" />
+</div>
 
-![Languages](https://skillicons.dev/icons?i=cs,python,java,cpp,c,js,ts)
-
-**Backend & Frontend**
-
-![Frameworks](https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express,react,nextjs,angular,flutter)
-
-**Databases**
-
-![Databases](https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite)
-
-SQL Server · Oracle · PostGIS · Entity Framework Core
-
-**DevOps & Tools**
-
-![DevOps](https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,azure,postman)
-
-CI/CD · Azure DevOps · REST APIs · OpenAPI
-
-**AI & Machine Learning**
-
-![AI](https://skillicons.dev/icons?i=sklearn,tensorflow)
-
-NumPy · Pandas · Matplotlib · Machine Learning
+<p align="center">
+  SQL Server · Oracle · PostGIS · Entity Framework Core · REST APIs · OpenAPI<br>
+  Azure DevOps · CI/CD · Docker Compose · NumPy · Pandas · Matplotlib
+</p>
 
 ## 🚀 Featured Project
 
 ### [MoveMint — Sustainable Urban Mobility Platform](https://github.com/MoveMint-Dev)
 
-Deloitte-sponsored graduation project in development, focused on sustainable transportation, intelligent route planning, trip verification, carbon emissions estimation, and commuter rewards across Greater Cairo.
+A Deloitte-sponsored graduation project in development, focused on sustainable urban transportation, intelligent route planning, trip verification, carbon emissions estimation, and commuter rewards across Greater Cairo.
 
 ![MoveMint Stack](https://skillicons.dev/icons?i=python,fastapi,postgres,flutter,docker,tensorflow)
 
@@ -69,13 +52,13 @@ Deloitte-sponsored graduation project in development, focused on sustainable tra
 
 ## 🏆 Experience & Achievements
 
-- National Bank of Egypt — Deployment Internship.
-- USAID Egyptian Pioneers — Scholarship.
-- DEPI — Full-Stack .NET Development.
-- NTI — MEAN Stack Development.
-- NASA Space Apps Challenge.
-- Vodafone AI Hackathon.
-- Orange Digital Center Bootcamp.
+- **National Bank of Egypt** — Deployment Internship.
+- **USAID Egyptian Pioneers** — Scholarship.
+- **DEPI** — Full-Stack .NET Development.
+- **NTI** — MEAN Stack Development.
+- **NASA Space Apps Challenge** — Participant.
+- **Vodafone AI Hackathon** — Participant.
+- **Orange Digital Center** — Bootcamp.
 
 ## 📊 GitHub Statistics
 
