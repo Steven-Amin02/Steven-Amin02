@@ -61,20 +61,12 @@ A Deloitte-sponsored graduation project in development, focused on sustainable u
 - **Orange Digital Center** — Bootcamp.
 
 
-## 📊 GitHub Activity
+
+## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Steven-Amin02&theme=github_dark" width="100%" alt="GitHub Contribution Activity" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Steven-Amin02&theme=github_dark" width="48%" alt="GitHub Statistics" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Steven-Amin02&theme=github_dark" width="48%" alt="Languages by Repository" />
-</div>
-
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Steven-Amin02&theme=github-dark-blue&hide_border=true" width="65%" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Steven-Amin02&theme=github_dark" height="140" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Steven-Amin02&theme=github_dark" height="140" alt="Languages" />
 </div>
 
 ---
