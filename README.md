@@ -1,46 +1,144 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
 
-###
+<h1 align="center">Hi 👋, I'm Steven Amin</h1>
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-</div>
-
-###
+<h3 align="center">
+  Software Engineer | Full-Stack Developer | Backend & DevOps Enthusiast
+</h3>
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=maurodesouza.maurodesouza&"  />
+  <a href="https://www.linkedin.com/in/steven-amin02/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://stevenamin.me/">
+    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="mailto:stevenameen02@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </div>
-
-###
-
-<h1 align="center">hey there 👋</h1>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm Steven Amin<br><br>- 🔭 I’m studying Software Engineer<br>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=maurodesouza&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+  <img src="https://komarev.com/ghpvc/?username=Steven-Amin02&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
 
-###
+---
+
+## 👨‍💻 About Me
+
+I'm a Software Engineer and final-year Computer Science student at Ain Shams University, passionate about building scalable, reliable, and impactful software solutions.
+
+- 🎓 Computer Science Student — Ain Shams University, Class of 2027.
+- 💼 Deployment Intern at the National Bank of Egypt (NBE).
+- 🚀 Working on MoveMint, a Deloitte-sponsored graduation project focused on sustainable urban mobility.
+- 🌍 USAID Egyptian Pioneers Scholar.
+- 💻 Interested in Backend Engineering, Full-Stack Development, Software Architecture, and DevOps.
+- 🌱 Currently exploring scalable backend systems, cloud technologies, and AI integration.
+- 🤝 Open to internships, collaborations, and software engineering opportunities.
+- 🌐 Portfolio: [stevenamin.me](https://stevenamin.me/)
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=cs,python,java,cpp,c,js,ts" />
+</div>
+
+### Backend Development
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express" />
+</div>
+
+### Frontend & Mobile Development
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=angular,react,html,css,bootstrap,flutter" />
+</div>
+
+### Databases
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" />
+</div>
+
+SQL Server • Oracle • PostGIS • Entity Framework Core
+
+### DevOps & Development Tools
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,azure,postman,visualstudio,vscode" />
+</div>
+
+CI/CD • Azure DevOps • REST APIs • OpenAPI • Swagger
+
+### Artificial Intelligence & Data Science
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow" />
+</div>
+
+Machine Learning • NumPy • Pandas • Matplotlib
+
+---
+
+## 🚀 Featured Project
+
+### MoveMint — Sustainable Urban Mobility Platform
+
+Deloitte-sponsored graduation project designed to promote sustainable transportation across Greater Cairo through intelligent route planning, trip verification, carbon emissions estimation, and commuter rewards.
+
+**Technologies:** FastAPI, Python, PostgreSQL, PostGIS, Flutter, Docker, GTFS, TensorFlow Lite.
+
+**Architecture:** Modular Monolith, REST APIs, Contract-First Development.
+
+[Explore MoveMint on GitHub](https://github.com/MoveMint-Dev)
+
+---
+
+## 🏆 Experience & Achievements
+
+- National Bank of Egypt — Deployment Internship
+- USAID Egyptian Pioneers Scholarship
+- Deloitte-Sponsored Graduation Project
+- Digital Egypt Pioneers Initiative — Full-Stack .NET
+- National Telecommunication Institute — MEAN Stack
+- NASA Space Apps Challenge
+- Vodafone AI Hackathon
+- Orange Digital Center Bootcamp
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Steven-Amin02&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Steven-Amin02&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Steven-Amin02&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Steven-Amin02&theme=github-dark&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+</div>
+
+---
+
+<div align="center">
+
+  **Let's connect, collaborate, and build impactful software.**
+
+  <a href="https://stevenamin.me/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/steven-amin02/">LinkedIn</a> •
+  <a href="mailto:stevenameen02@gmail.com">Email</a>
+
+</div>
