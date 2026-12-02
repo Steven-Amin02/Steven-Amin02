@@ -65,8 +65,8 @@ A Deloitte-sponsored graduation project in development, focused on sustainable u
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Steven-Amin02&theme=github_dark" height="140" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Steven-Amin02&theme=github_dark" height="140" alt="Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Steven-Amin02&theme=github_dark" height="180" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Steven-Amin02&theme=github_dark" height="180" alt="Languages" />
 </div>
 
 ---
