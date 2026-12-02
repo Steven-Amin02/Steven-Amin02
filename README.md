@@ -111,12 +111,13 @@ Deloitte-sponsored graduation project designed to promote sustainable transporta
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Steven-Amin02&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Steven-Amin02&show_icons=true&theme=github_dark&hide_border=true" height="170" alt="GitHub Stats" />
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Steven-Amin02&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Steven-Amin02&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -128,10 +129,9 @@ Deloitte-sponsored graduation project designed to promote sustainable transporta
 ## 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Steven-Amin02&theme=github-dark&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Steven-Amin02&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
----
 
 <div align="center">
 
