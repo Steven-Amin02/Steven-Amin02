@@ -60,12 +60,18 @@ A Deloitte-sponsored graduation project in development, focused on sustainable u
 - **Vodafone AI Hackathon** — Participant.
 - **Orange Digital Center** — Bootcamp.
 
-## 📊 GitHub Statistics
+
+## 📊 GitHub Activity
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Steven-Amin02&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" height="160" alt="GitHub Statistics" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Steven-Amin02&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="160" alt="Most Used Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Steven-Amin02&theme=github_dark" width="100%" alt="GitHub Contribution Activity" />
 </div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Steven-Amin02&theme=github_dark" width="48%" alt="GitHub Statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Steven-Amin02&theme=github_dark" width="48%" alt="Languages by Repository" />
+</div>
+
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Steven-Amin02&theme=github-dark-blue&hide_border=true" width="65%" alt="GitHub Streak" />
