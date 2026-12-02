@@ -120,8 +120,11 @@ Deloitte-sponsored graduation project designed to promote sustainable transporta
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Steven-Amin02&layout=compact&theme=github_dark&hide_border=true" height="170" alt="Top Languages" />
 </div>
 
+
+## 🔥 GitHub Streak
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Steven-Amin02&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Steven-Amin02&starting_year=2025&theme=github-dark-blue&hide_border=true&timezone=Africa%2FCairo&mode=daily" alt="GitHub Streak" />
 </div>
 
 ---
